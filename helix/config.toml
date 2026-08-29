@@ -1,0 +1,261 @@
+theme = "github_dark"
+
+[editor]
+jump-label-alphabet = "ehntosiaurlmpdyg"
+indent-guides.render = true
+
+[editor.whitespace.render]
+newline = "all"
+
+[keys.normal]
+t = "select_mode"
+
+y = "move_char_left"
+n = "move_visual_line_down"
+e = "move_visual_line_up"
+o = "move_char_right"
+
+O = "no_op"
+
+h = "extend_line_below"
+H = "extend_line_above"
+
+v = "copy_selection_on_next_line"
+V = "copy_selection_on_prev_line"
+
+x = "select_regex"
+X = "split_selection"
+A-x = "split_selection_on_newline"
+
+c = "move_next_word_end"
+C = "move_next_long_word_end"
+
+f = "find_till_char"
+j = "till_prev_char"
+F = "find_next_char"
+J = "find_prev_char"
+
+a = "insert_mode"
+i = "append_mode"
+A = "insert_at_line_start"
+I = "insert_at_line_end"
+
+D = "delete_selection_noyank"
+
+s = "change_selection"
+S = "change_selection_noyank"
+A-s = "change_selection_noyank"
+
+A-c = "no_op"
+
+k = "yank"
+
+l = "open_below"
+L = "open_above"
+
+N = "search_next"
+E = "search_prev"
+
+"C-;" = "flip_selections"
+
+"ret" = ":write"
+"S-ret" = ":write-all"
+
+[keys.normal.z]
+n = "scroll_down"
+e = "scroll_up"
+
+j = "no_op"
+k = "no_op"
+N = "no_op"
+
+[keys.normal.g]
+s = ["collapse_selection", "extend_to_line_start"]
+o = ["collapse_selection", "extend_to_line_end"]
+y = ["collapse_selection", "extend_to_first_nonwhitespace"]
+
+e = "goto_file_start"
+n = "goto_last_line"
+l = "goto_file_end"
+
+u = "goto_next_buffer"
+
+h = "goto_word"
+
+k = "no_op"
+j = "no_op"
+
+[keys.normal.C-w]
+y = "jump_view_left"
+n = "jump_view_down"
+e = "jump_view_up"
+o = "jump_view_right"
+
+C-y = "jump_view_left"
+C-n = "jump_view_down"
+C-e = "jump_view_up"
+C-o = "jump_view_right"
+
+Y = "swap_view_left"
+N = "swap_view_down"
+E = "swap_view_up"
+O = "swap_view_right"
+
+k = "wonly"
+
+h = "no_op"
+j = "no_op"
+l = "no_op"
+
+C-h = "no_op"
+C-j = "no_op"
+C-l = "no_op"
+C-k = "no_op"
+
+H = "no_op"
+J = "no_op"
+K = "no_op"
+L = "no_op"
+
+[keys.normal.space]
+k = "yank_to_clipboard"
+K = "yank_main_selection_to_clipboard"
+
+y = "no_op"
+Y = "no_op"
+
+[keys.insert]
+C-y = "delete_char_backward"
+C-o = "delete_char_forward"
+
+C-n = "kill_to_line_end"
+C-e = "kill_to_line_start"
+
+C-l = "insert_newline"
+# Behavior here is technically different from insert_newline
+C-S-l = "open_above"
+S-ret = "open_above"
+
+C-h = "no_op"
+C-j = "no_op"
+C-k = "no_op"
+
+C-d = "no_op"
+C-u = "no_op"
+
+#==========================================#
+# full copy of normal maps for visual mode #
+#==========================================#
+
+[keys.select]
+t = "normal_mode"
+
+y = "extend_char_left"
+n = "extend_visual_line_down"
+e = "extend_visual_line_up"
+o = "extend_char_right"
+
+O = "no_op"
+
+h = "extend_line_below"
+H = "extend_line_above"
+
+v = "copy_selection_on_next_line"
+V = "copy_selection_on_prev_line"
+
+x = "select_regex"
+X = "split_selection"
+A-x = "split_selection_on_newline"
+
+c = "extend_next_word_end"
+C = "extend_next_long_word_end"
+
+f = "extend_till_char"
+j = "extend_till_prev_char"
+F = "extend_next_char"
+J = "extend_prev_char"
+
+a = "insert_mode"
+i = "append_mode"
+A = "insert_at_line_start"
+I = "insert_at_line_end"
+
+D = "delete_selection_noyank"
+
+s = "change_selection"
+S = "change_selection_noyank"
+A-s = "change_selection_noyank"
+
+A-c = "no_op"
+
+k = "yank"
+
+l = "open_below"
+L = "open_above"
+
+N = "extend_search_next"
+E = "extend_search_prev"
+
+"C-;" = "flip_selections"
+
+[keys.select.z]
+n = "scroll_down"
+e = "scroll_up"
+
+j = "no_op"
+k = "no_op"
+
+[keys.select.g]
+s = "extend_to_line_start"
+o = "extend_to_line_end"
+y = "extend_to_first_nonwhitespace"
+
+e = "extend_to_file_start"
+n = "extend_to_last_line"
+l = "extend_to_file_end"
+
+u = "goto_next_buffer"
+
+h = "extend_to_word"
+
+k = "no_op"
+j = "no_op"
+
+[keys.select.C-w]
+y = "jump_view_left"
+n = "jump_view_down"
+e = "jump_view_up"
+o = "jump_view_right"
+
+C-y = "jump_view_left"
+C-n = "jump_view_down"
+C-e = "jump_view_up"
+C-o = "jump_view_right"
+
+Y = "swap_view_left"
+N = "swap_view_down"
+E = "swap_view_up"
+O = "swap_view_right"
+
+k = "wonly"
+
+h = "no_op"
+j = "no_op"
+l = "no_op"
+
+C-h = "no_op"
+C-j = "no_op"
+C-l = "no_op"
+C-k = "no_op"
+
+H = "no_op"
+J = "no_op"
+K = "no_op"
+L = "no_op"
+
+[keys.select.space]
+k = "yank_to_clipboard"
+K = "yank_main_selection_to_clipboard"
+
+y = "no_op"
+Y = "no_op"
