@@ -1,0 +1,49 @@
+[icon]
+prepend_dirs = [
+	# { name = ".config", text = "", fg = "#D29922" },
+  { name = "Scripts", text = "󰯂", fg = "#00bcd4" },
+  { name = "Code", text = "󰈮", fg = "#00bcd4" },
+  { name = "Dev", text = "󰈮", fg = "#00bcd4" },
+  { name = "Development", text = "󰈮", fg = "#00bcd4" },
+  { name = "Images", text = "", fg = "#00bcd4" },
+  { name = "Videos", text = "", fg = "#00bcd4" },
+  { name = "Downloads", text = "󰇚", fg = "#00bcd4" },
+  { name = "Documents", text = "󰈙", fg = "#00bcd4" },
+  { name = "Games", text = "󰊴", fg = "#00bcd4" },
+  { name = "Projects", text = "", fg = "#00bcd4" },
+  { name = ".desktop", text = "", fg = "#00bcd4" },
+  { name = ".music", text = "", fg = "#00bcd4" },
+  { name = ".public", text = "", fg = "#00bcd4" },
+  { name = "home", text = "", fg = "#00bcd4" },
+  { name = "sarah", text = "", fg = "#00bcd4" },
+  { name = "mnt", text = "󱊞", fg = "#00bcd4" },
+  { name = "boot", text = "󰋊", fg = "#00bcd4" },
+  { name = "etc", text = "", fg = "#00bcd4" },
+	# copy in lowercase
+  { name = "scripts", text = "󰯂", fg = "#00bcd4" },
+  { name = "code", text = "󰈮", fg = "#00bcd4" },
+  { name = "development", text = "󰈮", fg = "#00bcd4" },
+  { name = "images", text = "", fg = "#00bcd4" },
+  { name = "videos", text = "", fg = "#00bcd4" },
+  { name = "downloads", text = "󰇚", fg = "#00bcd4" },
+  { name = "documents", text = "󰈙", fg = "#00bcd4" },
+  { name = "games", text = "󰊴", fg = "#00bcd4" },
+  { name = "projects", text = "", fg = "#00bcd4" },
+]
+
+[tabs]
+active   = { bg = "blue", fg = "white", bold = true }
+inactive = { fg = "blue", bg = "white" }
+
+[mode]
+normal_main = { fg = "white", bg = "blue", bold = true }
+normal_alt  = { fg = "blue", bg = "white" }
+
+select_main = { fg = "white", bg = "red", bold = true }
+select_alt  = { fg = "red", bg = "white" }
+
+unset_main = { fg = "white", bg = "red", bold = true }
+unset_alt  = { fg = "red", bg = "white" }
+
+# Doesn't work for some reason
+progress_error = { fg = "lightyellow", bg = "red" }
