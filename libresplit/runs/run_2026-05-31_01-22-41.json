@@ -1,0 +1,284 @@
+{
+  "title": "Peggle Deluxe - Adventure Mode",
+  "attempt_count": 145,
+  "finished_count": 7,
+  "final_time": "1:07.118140",
+  "reason": "FINISHED",
+  "splits": [
+    {
+      "title": "(1-1) Peggleland",
+      "time": "0.399852",
+      "segment": "0.399852"
+    },
+    {
+      "title": "(1-2) Slip and Slide",
+      "time": "0.863789",
+      "segment": "0.463937"
+    },
+    {
+      "title": "(1-3) Bjorn's Gazebo",
+      "time": "1.055985",
+      "segment": "0.192196"
+    },
+    {
+      "title": "(1-4) Das Bucket",
+      "time": "1.231603",
+      "segment": "0.175618"
+    },
+    {
+      "title": "(1-5) Snow Day",
+      "time": "18.431695",
+      "segment": "17.200092"
+    },
+    {
+      "title": "(2-1) Birdy's Crib",
+      "time": "42.135603",
+      "segment": "23.703908"
+    },
+    {
+      "title": "(2-2) Buffalo Wings",
+      "time": "42.935716",
+      "segment": "0.800113"
+    },
+    {
+      "title": "(2-3) Skate Park",
+      "time": "45.151439",
+      "segment": "2.215723"
+    },
+    {
+      "title": "(2-4) Spiral of Doom",
+      "time": "53.886984",
+      "segment": "8.735545"
+    },
+    {
+      "title": "(2-5) Mr. Peepers",
+      "time": "56.215398",
+      "segment": "2.328414"
+    },
+    {
+      "title": "(3-1) Scarab Crunch",
+      "time": "57.318821",
+      "segment": "1.103423"
+    },
+    {
+      "title": "(3-2) Infinite Cheese",
+      "time": "57.830657",
+      "segment": "0.511836"
+    },
+    {
+      "title": "(3-3) Ra Deal",
+      "time": "58.375343",
+      "segment": "0.544686"
+    },
+    {
+      "title": "(3-4) Croco-gator Pit",
+      "time": "58.766931",
+      "segment": "0.391588"
+    },
+    {
+      "title": "(3-5) The Fever Level",
+      "time": "59.430877",
+      "segment": "0.663946"
+    },
+    {
+      "title": "(4-1) The Amoeban",
+      "time": "1:01.159250",
+      "segment": "1.728373"
+    },
+    {
+      "title": "(4-2) The Last Flower",
+      "time": "1:01.911035",
+      "segment": "0.751785"
+    },
+    {
+      "title": "(4-3) We Come in Peace",
+      "time": "1:04.174677",
+      "segment": "2.263642"
+    },
+    {
+      "title": "(4-4) Maid in Space",
+      "time": "1:04.710827",
+      "segment": "0.536150"
+    },
+    {
+      "title": "(4-5) Getting the Spare",
+      "time": "1:04.966771",
+      "segment": "0.255944"
+    },
+    {
+      "title": "(5-1) Pearl Clam",
+      "time": "1:05.143213",
+      "segment": "0.176442"
+    },
+    {
+      "title": "(5-2) Insane Aquarium",
+      "time": "1:05.319257",
+      "segment": "0.176044"
+    },
+    {
+      "title": "(5-3) Tasty Waves",
+      "time": "1:05.517877",
+      "segment": "0.198620"
+    },
+    {
+      "title": "(5-4) Our Favorite Eel",
+      "time": "1:05.568658",
+      "segment": "0.050781"
+    },
+    {
+      "title": "(5-5) Love Story",
+      "time": "1:05.618895",
+      "segment": "0.050237"
+    },
+    {
+      "title": "(6-1) Waves",
+      "time": "1:05.668049",
+      "segment": "0.049154"
+    },
+    {
+      "title": "(6-2) Spiderweb",
+      "time": "1:05.718727",
+      "segment": "0.050678"
+    },
+    {
+      "title": "(6-3) Blockers",
+      "time": "1:05.769495",
+      "segment": "0.050768"
+    },
+    {
+      "title": "(6-4) Baseball",
+      "time": "1:05.818677",
+      "segment": "0.049182"
+    },
+    {
+      "title": "(6-5) Vermin",
+      "time": "1:05.867868",
+      "segment": "0.049191"
+    },
+    {
+      "title": "(7-1) Holland Oats",
+      "time": "1:05.918048",
+      "segment": "0.050180"
+    },
+    {
+      "title": "(7-2) I Heart Flowers",
+      "time": "1:05.968710",
+      "segment": "0.050662"
+    },
+    {
+      "title": "(7-3) Workin from Home",
+      "time": "1:06.019426",
+      "segment": "0.050716"
+    },
+    {
+      "title": "(7-4) Tula's Ride",
+      "time": "1:06.069609",
+      "segment": "0.050183"
+    },
+    {
+      "title": "(7-5) 70 and Sunny",
+      "time": "1:06.117991",
+      "segment": "0.048382"
+    },
+    {
+      "title": "(8-1) Win a Monkey",
+      "time": "1:06.168027",
+      "segment": "0.050036"
+    },
+    {
+      "title": "(8-2) Dog Pinball",
+      "time": "1:06.218890",
+      "segment": "0.050863"
+    },
+    {
+      "title": "(8-3) Spin Again",
+      "time": "1:06.269587",
+      "segment": "0.050697"
+    },
+    {
+      "title": "(8-4) Roll 'em",
+      "time": "1:06.319730",
+      "segment": "0.050143"
+    },
+    {
+      "title": "(8-5) Five of a Kind",
+      "time": "1:06.368288",
+      "segment": "0.048558"
+    },
+    {
+      "title": "(9-1) The Love Moat",
+      "time": "1:06.419126",
+      "segment": "0.050838"
+    },
+    {
+      "title": "(9-2) Doom with a View",
+      "time": "1:06.468428",
+      "segment": "0.049302"
+    },
+    {
+      "title": "(9-3) Rhombi",
+      "time": "1:06.520715",
+      "segment": "0.052287"
+    },
+    {
+      "title": "(9-4) 9 Luft Balloons",
+      "time": "1:06.568711",
+      "segment": "0.047996"
+    },
+    {
+      "title": "(9-5) Twisted Sisters",
+      "time": "1:06.618150",
+      "segment": "0.049439"
+    },
+    {
+      "title": "(10-1) Spin Cycle",
+      "time": "1:06.668761",
+      "segment": "0.050611"
+    },
+    {
+      "title": "(10-2) The Dude Abides",
+      "time": "1:06.718442",
+      "segment": "0.049681"
+    },
+    {
+      "title": "(10-3) When Pigs Fly",
+      "time": "1:06.769826",
+      "segment": "0.051384"
+    },
+    {
+      "title": "(10-4) Yang, Yin",
+      "time": "1:06.819558",
+      "segment": "0.049732"
+    },
+    {
+      "title": "(10-5) Zen Frog",
+      "time": "1:06.868139",
+      "segment": "0.048581"
+    },
+    {
+      "title": "(11-1) Paw Reader",
+      "time": "1:06.918772",
+      "segment": "0.050633"
+    },
+    {
+      "title": "(11-2) End of Time",
+      "time": "1:06.968015",
+      "segment": "0.049243"
+    },
+    {
+      "title": "(11-3) Billions &amp; Billions",
+      "time": "1:07.018608",
+      "segment": "0.050593"
+    },
+    {
+      "title": "(11-4) Don't Panic",
+      "time": "1:07.069574",
+      "segment": "0.050966"
+    },
+    {
+      "title": "(11-5) Beyond Reason",
+      "time": "1:07.118140",
+      "segment": "0.048566"
+    }
+  ]
+}

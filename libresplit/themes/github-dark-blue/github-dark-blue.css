@@ -1,0 +1,386 @@
+/***********************************
+ *  "Kawaii Urn" by mellowa (May)  *
+ **********************************/
+
+@define-color default-background alpha(#0d1117, 0.7);
+@define-color alt-background alpha(#151b23, 0.7);
+@define-color box-background alpha(#0a0c10, 0.7);
+
+@define-color border #3d444d;
+@define-color last-split-fg #f0f6fc;
+@define-color default-text #f0f6fc;
+@define-color accent #0a0c10;
+@define-color accent-fg #f0f6fc;
+@define-color accent-text #f0f6fc;
+@define-color accent-text-even @accent-text;
+@define-color time-text #f0f6fc;
+
+@define-color best-bg #362718;
+@define-color done-bg #142f19;
+@define-color ahead-bg #142f19;
+@define-color behind-bg #33202C;
+@define-color losing-bg #3a1e1d;
+
+@define-color best-fg #f6ab60;
+@define-color ahead-fg #56d364;
+@define-color behind-fg #de84b9;
+@define-color losing-fg #ff7b72;
+/* @define-color winning-fg #999999; */
+
+@define-color dark-blue #82aefa;
+@define-color light-blue #79c0ff;
+
+* {
+  font-family:
+    "Noto Sans",
+    "Noto Sans Mono";
+}
+
+scrollbar* {
+  background-color: transparent;
+  border: none;
+  color: transparent;
+}
+
+.window,
+.header {
+  background-color: @default-background;
+  color: @default-text;
+  padding: 8px;
+  margin-bottom: 0px;
+}
+
+.header {
+  background-color: @accent;
+  color: @accent-fg;
+  padding: 6px;
+  border-radius: 0px 0px 0px 0px;
+  font-weight: 500;
+  border-top: 1px solid @border;
+  border-left: 1px solid @border;
+  border-right: 1px solid @border;
+}
+
+.title {
+  font-size: 13pt;
+  font-weight: 500;
+}
+
+.attempt-count {
+  color: alpha(@accent-fg, 0.5);
+  font-size: 12pt;
+  font-weight: 400;
+  padding-top: 6px;
+  padding-bottom: 2px;
+  margin-right: 2px;
+}
+
+.time {
+  color: @time-text;
+}
+
+.timer {
+  background-image: url("assets/timerAhead.png");
+  background-size: cover;
+  color: @ahead-fg;
+  /* this only affects the last split timer, since there's no element for it */
+  font-size: 13pt;
+  min-height: 10px;
+  padding-top: 3px;
+  padding-right: 7px;
+  padding-bottom: 0px;
+  margin-bottom: 0px;
+  margin-top: 0px;
+}
+
+.timer-millis {
+  font-size: 15pt;
+  padding-bottom: 4pt;
+  padding-right: 0pt;
+}
+
+.timer-seconds {
+  font-size: 26pt;
+}
+
+.prev-segment {
+  background-color: @box-background;
+  color: @dark-blue;
+}
+
+.timer.delay,
+.timer.done {
+  background-image: url("assets/timerNoRun.png");
+}
+
+.timer.behind {
+  background-image: url("assets/timerBehind.png");
+  color: @behind-fg;
+}
+
+.timer.losing {
+  background-image: url("assets/timerLosing.png");
+  color: @losing-fg;
+}
+
+.timer.ahead {
+  color: @ahead-fg;
+}
+
+.timer.winning {
+  background-image: url("assets/timerLosing.png");
+  color: @winning-fg;
+}
+
+.splits {
+  border-left: 1px solid @border;
+  border-right: 1px solid @border;
+  border-bottom: 1px solid @border;
+}
+
+.split {
+  padding: 1px 10px 1px 10px;
+  background-color: @default-background;
+  transition: 0.1s margin ease;
+  min-height: 20px;
+  font-size: 11pt;
+}
+
+.split:nth-child(even) {
+  background-color: @alt-background;
+}
+
+.split-title {
+  font-weight: 400;
+}
+
+.split-icon {
+  margin-top: 4px;
+  margin-bottom: 4px;
+  margin-right: 3px;
+  /* border-radius: 100%; */
+}
+
+.split-time {
+  color: @default-font;
+  font-weight: 400;
+}
+
+.split-last {
+  padding: 5px 10px 2.5px 10px;
+  border-top: 1px solid @border;
+  transition: 0.5s margin ease;
+  min-height: 20px;
+  font-size: 11pt;
+}
+
+.split-last .split-time {
+  color: alpha(@default-text, 0.8);
+}
+
+.current-split {
+  margin-left: 10px;
+  margin-right: 10px;
+  background-image: url("assets/currentSplitBackground.png");
+  background-size: cover;
+  color: @accent-text;
+  transition: margin linear 25ms;
+  /* border-radius: 10px; */
+  padding-top: 11px;
+}
+
+.current-split:nth-child(even) {
+  margin-left: 10px;
+  margin-right: 10px;
+  background-image: url("assets/currentSplitBackgroundEven.png");
+  background-size: cover;
+  color: @accent-text-even;
+  transition: margin 25ms linear;
+  /* border-radius: 10px; */
+  padding-top: 11px;
+}
+
+.current-split .split-time {
+  color: alpha(@accent-text, 0.8);
+  font-weight: 500;
+}
+
+.current-split:nth-child(even) .split-time {
+  color: alpha(@accent-text-even, 0.8);
+  font-weight: 500;
+}
+
+.split-delta {
+  color: @default-text;
+  padding-left: 10px;
+  padding-right: 10px;
+  margin-top: 3px;
+  margin-bottom: 3px;
+  /* border-radius: 50px; */
+  transition: ease 0.3s background-color;
+  min-width: 60px;
+}
+
+.current-split .delta,
+.current-split .split-delta,
+.delta {
+  color: @default-text;
+  background-color: @ahead-bg;
+  padding-left: 10px;
+  padding-right: 10px;
+  margin-top: 3px;
+  margin-bottom: 3px;
+  /* border-radius: 50px; */
+  transition: ease 0.3s background-color;
+  min-width: 60px;
+}
+
+.delta.behind {
+  color: @default-text;
+  background-color: @behind-bg;
+  padding-left: 10px;
+  padding-right: 10px;
+  margin-top: 3px;
+  margin-bottom: 3px;
+  /* border-radius: 50px; */
+  transition: ease 0.3s background-color;
+  min-width: 60px;
+}
+
+.delta.losing {
+  color: @default-text;
+  background-color: @losing-bg;
+  padding-left: 10px;
+  padding-right: 10px;
+  margin-top: 3px;
+  margin-bottom: 3px;
+  /* border-radius: 50px; */
+  transition: ease 0.3s background-color;
+  min-width: 60px;
+}
+
+.delta.best-segment {
+  color: @default-text;
+  background-color: @best-bg;
+  padding-left: 10px;
+  padding-right: 10px;
+  margin-top: 3px;
+  margin-bottom: 3px;
+  /* border-radius: 50px; */
+  transition: ease 0.3s background-color;
+  min-width: 60px;
+}
+
+/* Previous segment */
+.window box.footer:nth-child(4) {
+  border-top: 1px solid @border;
+  border-left: 1px solid @border;
+  border-right: 1px solid @border;
+  margin-top: 15px;
+  padding: 7px 10px 1px 10px;
+  background-image: url("assets/boxTop.png");
+  background-size: cover;
+  background-color: @box-background;
+  font-size: 11pt;
+}
+
+/* Sum of best segments */
+.window box.footer:nth-child(5) {
+  border-left: 1px solid @border;
+  border-right: 1px solid @border;
+  border-radius: 0px;
+  padding: 1px 10px 1px 10px;
+  background-color: @box-background;
+  font-size: 11pt;
+}
+
+/* Personal best */
+.window box.footer:nth-child(6) {
+  /* border-bottom-left-radius: 15px; */
+  /* border-bottom-right-radius: 15px; */
+  border-bottom: 1px solid @border;
+  border-left: 1px solid @border;
+  border-right: 1px solid @border;
+  padding: 1px 10px 10px 10px;
+  background-color: @box-background;
+  font-size: 11pt;
+}
+
+.window box.footer:nth-child(7) {
+  background-color: transparent;
+}
+
+.prev-segment {
+  color: @ahead-fg;
+  padding-left: 0px;
+  padding-right: 0px;
+  margin-top: 0px;
+  margin-bottom: 0px;
+  border-radius: 0px;
+  transition: ease 0.3s background-color;
+  min-width: 0px;
+  background-color: transparent;
+}
+
+.prev-segment.behind {
+  color: @behind-fg;
+  padding-left: 0px;
+  padding-right: 0px;
+  margin-top: 0px;
+  margin-bottom: 0px;
+  border-radius: 0px;
+  transition: ease 0.3s background-color;
+  min-width: 0px;
+  background-color: transparent;
+}
+
+.prev-segment.losing {
+  color: @losing-fg;
+  padding-left: 0px;
+  padding-right: 0px;
+  margin-top: 0px;
+  margin-bottom: 0px;
+  border-radius: 0px;
+  transition: ease 0.3s background-color;
+  min-width: 0px;
+  background-color: transparent;
+}
+
+.prev-segment.best-segment {
+  color: @best-fg;
+  padding-left: 0px;
+  padding-right: 0px;
+  margin-top: 0px;
+  margin-bottom: 0px;
+  border-radius: 0px;
+  transition: ease 0.3s background-color;
+  min-width: 0px;
+  background-color: transparent;
+}
+
+.sum-of-bests {
+  color: @best-fg;
+  padding-left: 0px;
+  padding-right: 0px;
+  margin-top: 0px;
+  margin-bottom: 0px;
+  border-radius: 0px;
+  transition: ease 0.3s background-color;
+  min-width: 0px;
+  background-color: transparent;
+}
+
+.personal-best {
+  color: @ahead-fg;
+  padding-left: 0px;
+  padding-right: 0px;
+  margin-top: 0px;
+  margin-bottom: 0px;
+  transition: ease 0.3s background-color;
+  min-width: 0px;
+  background-color: transparent;
+}
+
+.time.timer {
+  background: none;
+}

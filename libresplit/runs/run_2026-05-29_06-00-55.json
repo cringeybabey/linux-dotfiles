@@ -1,0 +1,284 @@
+{
+  "title": "Peggle Extreme - Adventure Mode",
+  "attempt_count": 2,
+  "finished_count": 2,
+  "final_time": "12.567240",
+  "reason": "FINISHED",
+  "splits": [
+    {
+      "title": "1-1 (Peggleland)",
+      "time": "0.583984",
+      "segment": "0.583984"
+    },
+    {
+      "title": "1-2 (Slip and Slide)",
+      "time": "1.104133",
+      "segment": "0.520149"
+    },
+    {
+      "title": "1-3 (Bjorn's Gazebo)",
+      "time": "1.575560",
+      "segment": "0.471427"
+    },
+    {
+      "title": "1-4 (Das Bucket)",
+      "time": "2.040170",
+      "segment": "0.464610"
+    },
+    {
+      "title": "1-5 (Snow Day)",
+      "time": "2.519870",
+      "segment": "0.479700"
+    },
+    {
+      "title": "2-1 (Birdy's Crib)",
+      "time": "2.920208",
+      "segment": "0.400338"
+    },
+    {
+      "title": "2-2 (Buffalo Wings)",
+      "time": "3.120257",
+      "segment": "0.200049"
+    },
+    {
+      "title": "2-3 (Skate Park)",
+      "time": "3.279537",
+      "segment": "0.159280"
+    },
+    {
+      "title": "2-4 (Spiral of Doom)",
+      "time": "3.447472",
+      "segment": "0.167935"
+    },
+    {
+      "title": "2-5 (Mr. Peepers)",
+      "time": "3.592140",
+      "segment": "0.144668"
+    },
+    {
+      "title": "3-1 (Scarab Crunch)",
+      "time": "3.735599",
+      "segment": "0.143459"
+    },
+    {
+      "title": "3-2 (Infinite Cheese)",
+      "time": "3.879386",
+      "segment": "0.143787"
+    },
+    {
+      "title": "3-3 (Ra Deal)",
+      "time": "5.407427",
+      "segment": "1.528041"
+    },
+    {
+      "title": "3-4 (Croco-gator Pit)",
+      "time": "5.527799",
+      "segment": "0.120372"
+    },
+    {
+      "title": "3-5 (The Fever Level)",
+      "time": "5.655459",
+      "segment": "0.127660"
+    },
+    {
+      "title": "4-1 (The Amoeban)",
+      "time": "5.984107",
+      "segment": "0.328648"
+    },
+    {
+      "title": "4-2 (The Last Flower)",
+      "time": "6.135521",
+      "segment": "0.151414"
+    },
+    {
+      "title": "4-3 (We Come in Peace)",
+      "time": "6.192222",
+      "segment": "0.056701"
+    },
+    {
+      "title": "4-4 (Maid in Space)",
+      "time": "6.272171",
+      "segment": "0.079949"
+    },
+    {
+      "title": "4-5 (Getting the Spare)",
+      "time": "6.311828",
+      "segment": "0.039657"
+    },
+    {
+      "title": "5-1 (Pearl Clam)",
+      "time": "6.392086",
+      "segment": "0.080258"
+    },
+    {
+      "title": "5-2 (Insane Aquarium)",
+      "time": "6.446994",
+      "segment": "0.054908"
+    },
+    {
+      "title": "5-3 (Tasty Waves)",
+      "time": "6.528079",
+      "segment": "0.081085"
+    },
+    {
+      "title": "5-4 (Our Favorite Eel)",
+      "time": "6.583924",
+      "segment": "0.055845"
+    },
+    {
+      "title": "5-5 (Love Story)",
+      "time": "8.447820",
+      "segment": "1.863896"
+    },
+    {
+      "title": "6-1 (Waves)",
+      "time": "8.504070",
+      "segment": "0.056250"
+    },
+    {
+      "title": "6-2 (Spiderweb)",
+      "time": "8.560172",
+      "segment": "0.056102"
+    },
+    {
+      "title": "6-3 (Blockers)",
+      "time": "8.639337",
+      "segment": "0.079165"
+    },
+    {
+      "title": "6-4 (Baseball)",
+      "time": "9.567535",
+      "segment": "0.928198"
+    },
+    {
+      "title": "6-5 (Vermin)",
+      "time": "9.695839",
+      "segment": "0.128304"
+    },
+    {
+      "title": "7-1 (Holland Oats)",
+      "time": "9.751444",
+      "segment": "0.055605"
+    },
+    {
+      "title": "7-2 (I Heart Flowers)",
+      "time": "10.287789",
+      "segment": "0.536345"
+    },
+    {
+      "title": "7-3 (Workin from Home)",
+      "time": "10.351504",
+      "segment": "0.063715"
+    },
+    {
+      "title": "7-4 (Tula's Ride)",
+      "time": "10.415569",
+      "segment": "0.064065"
+    },
+    {
+      "title": "7-5 (70 and Sunny)",
+      "time": "10.503245",
+      "segment": "0.087676"
+    },
+    {
+      "title": "8-1 (Win a Monkey)",
+      "time": "10.568208",
+      "segment": "0.064963"
+    },
+    {
+      "title": "8-2 (Dog Pinball)",
+      "time": "10.655868",
+      "segment": "0.087660"
+    },
+    {
+      "title": "8-3 (Spin Again)",
+      "time": "10.712048",
+      "segment": "0.056180"
+    },
+    {
+      "title": "8-4 (Roll 'em)",
+      "time": "10.783733",
+      "segment": "0.071685"
+    },
+    {
+      "title": "8-5 (Five of a Kind)",
+      "time": "10.847574",
+      "segment": "0.063841"
+    },
+    {
+      "title": "9-1 (The Love Moat)",
+      "time": "10.919848",
+      "segment": "0.072274"
+    },
+    {
+      "title": "9-2 (Doom with a View)",
+      "time": "10.984105",
+      "segment": "0.064257"
+    },
+    {
+      "title": "9-3 (Rhombi)",
+      "time": "11.039745",
+      "segment": "0.055640"
+    },
+    {
+      "title": "9-4 (9 Luft Balloons)",
+      "time": "11.101359",
+      "segment": "0.061614"
+    },
+    {
+      "title": "9-5 (Twisted Sisters)",
+      "time": "11.168036",
+      "segment": "0.066677"
+    },
+    {
+      "title": "10-1 (Spin Cycle)",
+      "time": "11.240097",
+      "segment": "0.072061"
+    },
+    {
+      "title": "10-2 (The Dude Abides)",
+      "time": "11.295029",
+      "segment": "0.054932"
+    },
+    {
+      "title": "10-3 (When Pigs Fly)",
+      "time": "11.350604",
+      "segment": "0.055575"
+    },
+    {
+      "title": "10-4 (Yang, Yin)",
+      "time": "11.431936",
+      "segment": "0.081332"
+    },
+    {
+      "title": "10-5 (Zen Frog)",
+      "time": "11.487466",
+      "segment": "0.055530"
+    },
+    {
+      "title": "11-1 (Paw Reader)",
+      "time": "11.575972",
+      "segment": "0.088506"
+    },
+    {
+      "title": "11-2 (End of Time)",
+      "time": "11.624204",
+      "segment": "0.048232"
+    },
+    {
+      "title": "11-3 (Billions &amp; Billions)",
+      "time": "11.696134",
+      "segment": "0.071930"
+    },
+    {
+      "title": "11-4 (Don't Panic)",
+      "time": "11.768165",
+      "segment": "0.072031"
+    },
+    {
+      "title": "11-5 (Beyond Reason)",
+      "time": "12.567240",
+      "segment": "0.799075"
+    }
+  ]
+}
