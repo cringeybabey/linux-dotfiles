@@ -13,7 +13,7 @@ local games = "steam"
 local image_editor = "krita"
 
 -- Variables
-local MAX_ZOOM = 4
+local MAX_ZOOM = 40
 local MIN_ZOOM = 1
 local ZOOM_AMOUNT = 0.2
 local layout = "workman,us"

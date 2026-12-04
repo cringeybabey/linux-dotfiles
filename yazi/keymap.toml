@@ -59,7 +59,7 @@ prepend_keymap = [
 	# Added by me
 	{ on = "H", run = [ "toggle", "arrow -1" ], desc = "Toggle the current selection and move to the previous" },
 	# { on = "H", run = [ "toggle" ], desc = "Toggle the current file without moving to the next" },
-	# { on = "<Space>", run = "cd --interactive", desc = "Jump interactively" },
+	{ on = "<Space>", run = "cd --interactive", desc = "Jump interactively" },
 	# Defaults
 	{ on = "<C-a>",   run = "toggle_all --state=on", desc = "Select all files" },
 	{ on = "<C-r>",   run = "toggle_all",            desc = "Invert selection of all files" },
