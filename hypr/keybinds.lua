@@ -111,18 +111,16 @@ hl.bind(mainMod .. " + slash", hl.dsp.exec_cmd("playerctl previous"))
 -- hl.dsp.exec_cmd("switch_layout.sh"))
 
 hl.bind(mainMod .. " + X", function()
-    hl.notification.create({ text = "we were previously on: " .. layout, timeout = 3000 })
     if layout == "workman" or "workman,us" then
-    hl.notification.create({ text = "we were previously on: " .. layout, timeout = 3000 })
         hl.config({input={kb_layout="us,workman"}})
         layout = "us,workman"
-        hl.notification.create({ text = "switching to (top branch)): " .. layout, timeout = 3000 })
 
     elseif layout == "us,workman" or "us" then
         hl.config({input={kb_layout="workman"}})
         layout = "workman"
-        hl.notification.create({ text = "switching to (bottom branch): " .. layout, timeout = 3000 })
     end
+
+        hl.notification.create({ text = "Switched keyboard layout to " .. layout, timeout = 3000 })
 end)
 
 hl.bind(mainMod .. " + M", function()
