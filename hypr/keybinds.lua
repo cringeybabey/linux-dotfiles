@@ -124,9 +124,7 @@ hl.bind(mainMod .. " + X", function()
 end)
 
 hl.bind(mainMod .. " + M", function()
-    local active_window = hl.get_active_window().pid
-    -- local active_window = hl.get_active_window().initial_title
-    hl.exec_cmd("wpctl set-mute -p " .. active_window .. " toggle")
+    hl.exec_cmd("/home/sarah/.config/hypr/scripts/mute_active.sh")
 end)
 
 hl.bind(mainMod .. " + SHIFT + M", hl.dsp.exec_cmd("wpctl set-mute -p 5443 toggle"))
