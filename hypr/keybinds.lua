@@ -2,7 +2,6 @@
 local terminal = "foot"
 local tuiFileManager = "yazi"
 local fileManager = "dolphin"
--- local menu = "if pkill rofi; then \n echo yo \n else rofi -show drun \n fi"
 local menu = "dms ipc call spotlight toggle"
 local powermenu = "dms ipc call powermenu toggle"
 local discord = "discord"
@@ -112,14 +111,17 @@ hl.bind(mainMod .. " + slash", hl.dsp.exec_cmd("playerctl previous"))
 -- hl.dsp.exec_cmd("switch_layout.sh"))
 
 hl.bind(mainMod .. " + X", function()
-    hl.notification.create({ text = layout, timeout = 3000 })
+    hl.notification.create({ text = "we were previously on: " .. layout, timeout = 3000 })
     if layout == "workman" or "workman,us" then
-        hl.notification.create({ text = layout, timeout = 3000 })
+    hl.notification.create({ text = "we were previously on: " .. layout, timeout = 3000 })
         hl.config({input={kb_layout="us,workman"}})
         layout = "us,workman"
-    else
-        hl.config({input={kb_layout="workman,us"}})
-        layout = "workman,us"
+        hl.notification.create({ text = "switching to (top branch)): " .. layout, timeout = 3000 })
+
+    elseif layout == "us,workman" or "us" then
+        hl.config({input={kb_layout="workman"}})
+        layout = "workman"
+        hl.notification.create({ text = "switching to (bottom branch): " .. layout, timeout = 3000 })
     end
 end)
 
