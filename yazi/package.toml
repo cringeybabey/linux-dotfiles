@@ -1,12 +1,22 @@
 [[plugin.deps]]
 use = "yazi-rs/plugins:chmod"
-rev = "c591a36"
+rev = "67cefda"
 hash = "87472b05a8c420100f6a2b9cde1e7746"
 
 [[plugin.deps]]
 use = "boydaihungst/restore"
-rev = "7bfcfcb"
-hash = "bbb1569978e6d2b3e8343c6ca08a4ea6"
+rev = "864dd05"
+hash = "3070b579618c4831f5d7ca4293c1c275"
+
+[[plugin.deps]]
+use = "yazi-rs/plugins:mount"
+rev = "67cefda"
+hash = "87c6735e90fec4b6d8aca02451dde8a6"
+
+[[plugin.deps]]
+use = "cringeybabey/sys-clipboard"
+rev = "ae1e473"
+hash = "5bceb4127fd1bcac3e8a239a67c1171c"
 
 [flavor]
 deps = []
