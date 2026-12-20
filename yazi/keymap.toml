@@ -6,11 +6,12 @@
 
 prepend_keymap = [
 	# Plugins
-	{ on = "X", run = "plugin chmod", desc = "Chmod on selected files" },
-	{ on = "<C-x>", run = "plugin chmod", desc = "Chmod on selected files" },
+	{ on = "C", run = "plugin chmod", desc = "Chmod on selected files" },
   { on = "D", run = "plugin restore", desc = "Restore last deleted files/folders" },
 	{ on = "M", run = "plugin mount", desc = "Mount disk" },
-	{ on = "<C-m>", run = "plugin mount", desc = "Mount disk" },
+	{ on = [ "c", "k" ], run = 'plugin sys-clipboard -- --action=copy', desc = "Copy the file to clipboard" },
+	{ on = [ "c", "x" ], run = [ 'yank', 'plugin sys-clipboard -- --action=copy' ], desc = "Cut the file to clipboard" },
+	{ on = [ "c", "p" ], run = 'plugin sys-clipboard -- --action=paste', desc = "Paste the file from clipboard" },
 
 	# Restore
 	{ on = "<Esc>", run = "escape",             desc = "Exit visual mode, clear selection, or cancel search" },
@@ -19,6 +20,8 @@ prepend_keymap = [
 	{ on = "Q",     run = "quit --no-cwd-file", desc = "Quit without outputting cwd-file" },
 	{ on = "q", run = "quit",              desc = "Close the current tab, or quit if it's last" },
 	{ on = "<C-z>", run = "suspend",            desc = "Suspend the process" },
+	# Run shell while keeping yazi open
+	{ on = "!", for = "unix", run = 'shell fish --block', desc = "Open $SHELL here" },
 
 	# Hopping
 	{ on = "e", run = "arrow prev", desc = "Previous file" },
@@ -121,8 +124,6 @@ prepend_keymap = [
 	{ on = [ "c", "d" ], run = "copy dirname",          desc = "Copy the directory path" },
 	{ on = [ "c", "f" ], run = "copy filename",         desc = "Copy the filename" },
 	{ on = [ "c", "n" ], run = "copy name_without_ext", desc = "Copy the filename without extension" },
-	{ on = "<C-c>", run = [ "copy path", "printf 'copy\nfile://%s\n $(wl-paste)' | wl-copy --type text/uri-list" ],             desc = "Copy the file" },
-	{ on = [ "c", "k" ], run = [ "copy path", "printf 'copy\nfile://%s\n $(wl-paste)'" ],             desc = "Copy the file" },
 
 	# Filter
 	{ on = "f", run = "filter --smart", desc = "Filter files" },
@@ -202,7 +203,7 @@ prepend_keymap = [
 prepend_keymap = [
 	{ on = "<Esc>", run = "close", desc = "Close task manager" },
 	{ on = "<C-[>", run = "close", desc = "Close task manager" },
-	{ on = "<C-c>", run = "close", desc = "Close task manager" },
+	{ on = "<C-q>", run = "close", desc = "Close task manager" },
 	{ on = "v",     run = "close", desc = "Close task manager" },
 
 	{ on = "e", run = "arrow prev", desc = "Previous task" },
@@ -224,7 +225,7 @@ prepend_keymap = [
 prepend_keymap = [
 	{ on = "<Esc>", run = "close", desc = "Close the spot" },
 	{ on = "<C-[>", run = "close", desc = "Close the spot" },
-	{ on = "<C-c>", run = "close", desc = "Close the spot" },
+	{ on = "<C-q>", run = "close", desc = "Close the spot" },
 	{ on = "<Tab>", run = "close", desc = "Close the spot" },
 
 	{ on = "e", run = "arrow prev", desc = "Previous line" },
@@ -250,7 +251,7 @@ prepend_keymap = [
 prepend_keymap = [
 	{ on = "<Esc>",   run = "close",          desc = "Cancel pick" },
 	{ on = "<C-[>",   run = "close",          desc = "Cancel pick" },
-	{ on = "<C-c>",   run = "close",          desc = "Cancel pick" },
+	{ on = "<C-q>",   run = "close",          desc = "Cancel pick" },
 	{ on = "<Enter>", run = "close --submit", desc = "Submit the pick" },
 
 	{ on = "e", run = "arrow prev", desc = "Previous option" },
@@ -267,7 +268,7 @@ prepend_keymap = [
 [input]
 
 prepend_keymap = [
-	{ on = "<C-c>",   run = "close",          desc = "Cancel input" },
+	{ on = "<C-q>",   run = "close",          desc = "Cancel input" },
 	{ on = "<Enter>", run = "close --submit", desc = "Submit input" },
 	{ on = "<Esc>",   run = "escape",         desc = "Back to normal mode, or cancel input" },
 	{ on = "<C-[>",   run = "escape",         desc = "Back to normal mode, or cancel input" },
@@ -355,7 +356,7 @@ prepend_keymap = [
 prepend_keymap = [
 	{ on = "<Esc>",   run = "close",          desc = "Cancel the confirm" },
 	{ on = "<C-[>",   run = "close",          desc = "Cancel the confirm" },
-	{ on = "<C-c>",   run = "close",          desc = "Cancel the confirm" },
+	{ on = "<C-q>",   run = "close",          desc = "Cancel the confirm" },
 	{ on = "<Enter>", run = "close --submit", desc = "Submit the confirm" },
 
 	{ on = "n", run = "close",          desc = "Cancel the confirm" },
@@ -375,7 +376,7 @@ prepend_keymap = [
 [cmp]
 
 prepend_keymap = [
-	{ on = "<C-c>",   run = "close",                                      desc = "Cancel completion" },
+	{ on = "<C-q>",   run = "close",                                      desc = "Cancel completion" },
 	{ on = "<Tab>",   run = "close --submit",                             desc = "Submit the completion" },
 	{ on = "<Enter>", run = [ "close --submit", "input:close --submit" ], desc = "Complete and submit the input" },
 
@@ -398,7 +399,7 @@ prepend_keymap = [
 prepend_keymap = [
 	{ on = "<Esc>", run = "escape", desc = "Clear the filter, or hide the help" },
 	{ on = "<C-[>", run = "escape", desc = "Clear the filter, or hide the help" },
-	{ on = "<C-c>", run = "close",  desc = "Hide the help" },
+	{ on = "<C-q>", run = "close",  desc = "Hide the help" },
 
 	# Navigation
 	{ on = "e", run = "arrow prev", desc = "Previous line" },
