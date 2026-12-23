@@ -228,7 +228,8 @@ hl.config({
         sensitivity = -0.72, -- -1.0 - 1.0, 0 means no modification.
 
         touchpad = {
-            natural_scroll = false,
+            natural_scroll = true,
+            tap_to_click = true,
         },
     },
 })
@@ -293,6 +294,4 @@ hl.layer_rule({ match = { namespace = hyprpicker }, no_anim = true })
 hl.layer_rule({ match = { namespace = selection }, no_anim = true })
 
 -- DMS Include Configs
-require("dms.binds")
-require("dms.binds-user")
-require("dms.layout")
+require("dms.outputs")

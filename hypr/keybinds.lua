@@ -5,17 +5,19 @@ local fileManager = "dolphin"
 local menu = "dms ipc call spotlight toggle"
 local powermenu = "dms ipc call powermenu toggle"
 local discord = "discord"
+local signal = "signal-desktop"
 local calculator = "qalculate-qt"
 local browser = "firefox"
 local mail = "thunderbird"
 local games = "steam"
 local image_editor = "krita"
+local document_editor = "libreoffice --writer"
 
 -- Variables
 local MAX_ZOOM = 40
 local MIN_ZOOM = 1
 local ZOOM_AMOUNT = 0.2
-local layout = "workman,us"
+local layout = "workman"
 
 local mainMod = "SUPER" -- Sets "Windows" key as main modifier
 
@@ -111,12 +113,12 @@ hl.bind(mainMod .. " + slash", hl.dsp.exec_cmd("playerctl previous"))
 -- hl.dsp.exec_cmd("switch_layout.sh"))
 
 hl.bind(mainMod .. " + X", function()
-    if layout == "workman" or "workman,us" then
+    if layout == "workman" then
         hl.config({input={kb_layout="us,workman"}})
-        layout = "us,workman"
+        layout = "us"
 
-    elseif layout == "us,workman" or "us" then
-        hl.config({input={kb_layout="workman"}})
+    elseif layout == "us" then
+        hl.config({input={kb_layout="workman,us"}})
         layout = "workman"
     end
 
@@ -157,11 +159,13 @@ hl.bind(mainMod .. " + SUPER_L", hl.dsp.exec_cmd(menu), { release = true })
 hl.bind(mainMod .. " + return", hl.dsp.exec_cmd(terminal))
 hl.bind(mainMod .. " + SPACE + F", hl.dsp.exec_cmd(fileManager))
 hl.bind(mainMod .. " + SPACE + D", hl.dsp.exec_cmd(discord))
+hl.bind(mainMod .. " + SPACE + S", hl.dsp.exec_cmd(signal))
 hl.bind(mainMod .. " + SPACE + C", hl.dsp.exec_cmd(calculator))
 hl.bind(mainMod .. " + SPACE + B", hl.dsp.exec_cmd(browser))
 hl.bind(mainMod .. " + SPACE + M", hl.dsp.exec_cmd(mail))
 hl.bind(mainMod .. " + SPACE + G", hl.dsp.exec_cmd(games))
 hl.bind(mainMod .. " + SPACE + I", hl.dsp.exec_cmd(image_editor))
+hl.bind(mainMod .. " + SPACE + W", hl.dsp.exec_cmd(document_editor))
 
 -- Layout
 hl.bind(mainMod .. " + U", hl.dsp.window.pseudo())
