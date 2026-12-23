@@ -16,7 +16,7 @@ if hl.plugin.hyprbars ~= nil then
     hl.plugin.hyprbars.add_button({
         fg_color = "rgb(ffffff)",
         bg_color = "rgba(00000000)",
-        size = 23,
+        size = 21,
         icon = "🗙",
         action = "hyprctl dispatch 'hl.dsp.window.close()'"
     })
